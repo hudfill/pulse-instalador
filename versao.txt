@@ -1,3 +1,3 @@
-versao=0.6.0
+versao=0.7.0
 arquivo=Instalar-Pulse.exe
-sha256=c34e741e05d2e99e64e73deb33ebb961455be0f9dd5f931c643eca13e82252f2
+sha256=f48d799ab2d8d26cbf58f38f124672ff68bacbf7c910624e64219a2b05cf163b
